@@ -1,0 +1,532 @@
+/* -----------------------------------
+   GLOBAL
+----------------------------------- */
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    background: #faf9f7;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Center logo */
+img {
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+/* -----------------------------------
+   HEADER
+----------------------------------- */
+
+header {
+    background: #111;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* -----------------------------------
+   NAVIGATION 
+----------------------------------- */
+
+nav {
+    background: #222;
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffcc66;
+}
+
+/* -----------------------------------
+   HERO SECTION
+----------------------------------- */
+
+.hero {
+    background: url('Pics/background pic.jpeg') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-shadow: 0 0 10px #000;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    background: rgba(0,0,0,0.4);
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+/* -----------------------------------
+   MAIN CONTENT SECTIONS
+----------------------------------- */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background: #ffffff;
+    padding: 40px 35px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    margin-bottom: 55px;
+    border: 1px solid #f0e9df;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #2b2b2b;
+    letter-spacing: 0.5px;
+}
+
+section h3 {
+    font-size: 1.5rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #5a4633;
+    font-weight: 600;
+}
+
+section p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* -----------------------------------
+   LIST STYLING
+----------------------------------- */
+
+.item-list,
+.item-list2 {
+    padding-left: 0;
+    list-style: none;
+    margin-top: 20px;
+}
+
+.item-list li,
+.item-list2 li {
+    margin-bottom: 14px;
+    padding-left: 28px;
+    position: relative;
+    font-size: 1.05rem;
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+/* Custom handcrafted bullet */
+.item-list li::before,
+.item-list2 li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #b48a60;
+    font-size: 1.2rem;
+}
+
+/* -----------------------------------
+   SERVICES SECTION 
+----------------------------------- */
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.service-card {
+    background: #fff;
+    padding: 20px;
+    width: 260px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.service-card h4 {
+    margin-bottom: 10px;
+}
+
+/* -----------------------------------
+   FOOTER
+----------------------------------- */
+
+footer {
+    background: #111;
+    color: #ccc;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ffcc66;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #ffd98f;
+}
+
+/* -----------------------------------
+   RESPONSIVE DESIGN
+----------------------------------- */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    img {
+        width: 120px;
+        height: auto;
+    }
+}
+
+#recycle-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* symbols won't block clicks */
+    overflow: hidden;
+}
+
+.recycle-symbol {
+    position: absolute;
+    font-size: 2.5rem;
+    color: #4caf50;
+    opacity: 0.8;
+    animation: floatAround 8s linear forwards;
+}
+
+/* Floating + drifting + rotating animation */
+@keyframes floatAround {
+    0% {
+        transform: translate(0, 0) rotate(0deg) scale(0.6);
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    50% {
+        transform: translate(40px, -60px) rotate(120deg) scale(1);
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-60px, 80px) rotate(360deg) scale(1.3);
+        opacity: 0;
+    }
+}
+
+
+#sewing-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Shared animation */
+@keyframes floatAround {
+    0% {
+        transform: translate(0, 0) rotate(0deg) scale(0.6);
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    50% {
+        transform: translate(40px, -60px) rotate(140deg) scale(1);
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-60px, 80px) rotate(360deg) scale(1.3);
+        opacity: 0;
+    }
+}
+
+/* Sewing needle */
+.sewing-symbol {
+    position: absolute;
+    font-size: 2.5rem;
+    color: #6b4f3f; /* warm brown thread color */
+    opacity: 0.85;
+    animation: floatAround 8s linear forwards;
+}
+
+/* Scissors */
+.scissor-symbol {
+    position: absolute;
+    font-size: 2.5rem;
+    color: #444; /* metal color */
+    opacity: 0.85;
+    animation: floatAround 8s linear forwards;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+}
+
+form {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.product {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.img-wrap {
+  width: 100%;
+  padding-top: 75%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f0ebe4;
+}
+
+.img-wrap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.price {
+  font-weight: 600;
+}
+
+.product select,
+.product button {
+  width: 100%;
+}
+
+.addToOrderBtn {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 999px;
+  border: none;
+  background: #3b6b5c;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.addToOrderBtn:hover {
+  background: #32584c;
+}
+
+.add-confirmation {
+  font-size: 0.85rem;
+  color: #2f7a3e;
+  min-height: 1.1em;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* ORDER SECTION */
+
+.order-section {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.order-table th,
+.order-table td {
+  border-bottom: 1px solid #eee;
+  padding: 0.5rem;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.order-table th {
+  background: #f7f3ec;
+  font-weight: 600;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #b33a3a;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.cart-section {
+  margin: 0.75rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cart-section input {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.cart-total {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.checkout-buttons {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.stripe-btn {
+  padding: 0.6rem;
+  border-radius: 999px;
+  border: none;
+  background: #635bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.stripe-btn:disabled {
+  background: #b7b4ff;
+  cursor: not-allowed;
+}
+.paypal-btn {
+  padding: 0.6rem;
+  border-radius: 999px;
+  border: none;
+  background: #ffc439;
+  color: #111;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 0.5rem 2rem;
+  }
+
+  .order-section {
+    padding: 1rem;
+  }
+}
+.contact-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+    color: #555;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.6rem 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.contact-btn {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 999px;
+    border: none;
+    background: #3b6b5c;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact-btn:hover {
+    background: #32584c;
+}
+
+.contact-details {
+    margin-top: 2rem;
+    text-align: center;
+    color: #444;
+}
